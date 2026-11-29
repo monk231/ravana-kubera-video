@@ -357,31 +357,31 @@ export const MainVideo: React.FC = () => {
         }}
       >
         <svg viewBox="0 0 1080 1920" width="100%" height="100%">
-          <Sequence from={0} durationInFrames={216}>
+          <Sequence layout="none" from={0} durationInFrames={216}>
             <GoldenLankaEnv variant="day" />
             <RavanaCharacter x={540} y={1020} scale={1.3} />
           </Sequence>
 
-          <Sequence from={216} durationInFrames={258}>
+          <Sequence layout="none" from={216} durationInFrames={258}>
             <GoldenLankaEnv variant="day" />
             <PushpakaVimana x={540} y={540} scale={1.15} />
             <KuberaCharacter x={540} y={1040} scale={1.25} />
           </Sequence>
 
-          <Sequence from={474} durationInFrames={261}>
+          <Sequence layout="none" from={474} durationInFrames={261}>
             <GoldenLankaEnv variant="sunset" />
             <PushpakaVimana x={540} y={480} scale={1.1} />
             <RavanaCharacter x={320} y={1040} scale={1.2} action="attack" />
             <KuberaCharacter x={780} y={1050} scale={1.15} flip />
           </Sequence>
 
-          <Sequence from={735} durationInFrames={291}>
+          <Sequence layout="none" from={735} durationInFrames={291}>
             <GoldenLankaEnv variant="dark" />
             <RavanaCharacter x={350} y={1040} scale={1.25} action="attack" />
             <MessengerCharacter x={750} y={1070} scale={1.15} />
           </Sequence>
 
-          <Sequence from={1026} durationInFrames={204}>
+          <Sequence layout="none" from={1026} durationInFrames={204}>
             <GoldenLankaEnv variant="sunset" />
             <KuberaCharacter
               x={interpolate(frame - 1026, [0, 204], [320, 820])}
@@ -391,7 +391,7 @@ export const MainVideo: React.FC = () => {
             />
           </Sequence>
 
-          <Sequence from={1230} durationInFrames={276}>
+          <Sequence layout="none" from={1230} durationInFrames={276}>
             <GoldenLankaEnv variant="day" />
             <PushpakaVimana
               x={interpolate(frame - 1230, [0, 276], [220, 860])}
@@ -400,7 +400,7 @@ export const MainVideo: React.FC = () => {
             />
           </Sequence>
 
-          <Sequence from={1506} durationInFrames={189}>
+          <Sequence layout="none" from={1506} durationInFrames={189}>
             <GoldenLankaEnv variant="sunset" />
             <PushpakaVimana x={540} y={840} scale={1.4} />
           </Sequence>
