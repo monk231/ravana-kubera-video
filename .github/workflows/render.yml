@@ -8,6 +8,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Prepare Audio
+        run: |
+          mkdir -p public
+          MP3_FILE=$(find . -maxdepth 3 -iname "*.mp3" | head -n 1)
+          if [ -n "$MP3_FILE" ]; then
+            cp "$MP3_FILE" public/voiceover.mp3
+          fi
       - run: npm install
       - run: npx remotion browser ensure
       - run: npm run build
